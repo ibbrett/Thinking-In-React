@@ -2,8 +2,8 @@ import Image from "next/image";
 import KeyConceptsSection from "./components/KeyConceptsSection";
 import RenderingApproachesSection from "./components/RenderingApproachesSection";
 import RenderingApproachesCompared from "./components/RenderingApproachesCompared";
-import { NextJsSection } from "./components/NextJsSection";
-import { NextJsFooter } from "./components/NextJsFooter";
+// import { NextJsSection } from "./components/NextJsSection";
+// import { NextJsFooter } from "./components/NextJsFooter";
 
 export default function Home() {
   return (
